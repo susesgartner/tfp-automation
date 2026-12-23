@@ -376,5 +376,26 @@
     "workflow": "day2-ops-rancher2",
     "job": "v2-17",
     "timestamp": "2026-12-22T18:42:42Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "day2-ops-rancher2",
+    "job": "v2-15",
+    "timestamp": "2026-12-23T04:39:28Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "day2-ops-rancher2",
+    "job": "v2-16",
+    "timestamp": "2026-12-23T04:39:28Z"
+  },
+  {
+    "date": "",
+    "status": "failure",
+    "workflow": "day2-ops-rancher2",
+    "job": "v2-17",
+    "timestamp": "2026-12-23T04:39:28Z"
   }
 ]
